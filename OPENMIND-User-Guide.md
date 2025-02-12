@@ -12,5 +12,5 @@ An AI agent built on OM1 is capable of ingesting data from multiple sources (the
 * **Modular Architecture**: Designed with Python for simplicity and seamless integration.
 * **Data Input**: Made easier to add new data inputs.
 * **Hardware Support via Plugins**: Supports new hardware via plugins for API endpoints and specific robot hardware connections to ROS2, Zenoh, and CycloneDDS.
-* **Web-based debugging**: Display to watch the system work (WebSim at http://localhost:8000/)
-* **Preconfigured Endpoints**: Supports Voice-to-Speech, OpenAI’s gpt-4o, DeepSeek, and multiple Visual Language Models (VLMs) 
+* **Web-Based Debugging Display**: Watch the system at work (WebSim at http://localhost:8000/) for easy debugging through visuals.
+* **Pre-configured Endpoints**: Supports Voice-to-Speech, OpenAI’s gpt-4o, DeepSeek, and multiple Visual Language Models (VLMs) with pre-configured endpoints for each service.

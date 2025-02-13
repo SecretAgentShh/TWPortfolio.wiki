@@ -2,10 +2,9 @@
 
 Openmind’s OM1 is a modular AI runtime designed for agents and robots, with various capabilities including movement and speech.
 
-OM1 enables AI agents to be configured and deployed in digital and physical environments.
-An agent can be created and run in the cloud and also on physical robot hardware such as Quadrupeds. In the future, we hope to be accessible on TurtleBot 3 and Humanoids as well. 
+OM1 enables AI agents to be configured and deployed in digital and physical environments. For example, an agent can be created and run in the cloud and also on physical robot hardware such as Quadrupeds. In the future, we hope to be accessible on TurtleBot 3 and Humanoids as well. 
 
-An AI agent built on OM1 is capable of ingesting data from multiple sources (the Web, X/Twitter, cameras and LIDAR) and perform different actions like tweet, explore your house, shake your hand or talk to you. With OM1, you can talk to OpenAI's **gpt-4o** and literally shake hands with it.
+An AI agent built on OM1 is capable of ingesting data from multiple sources (the Web, X/Twitter, cameras and LIDAR) and performing various actions like tweeting, exploring your house, shaking your hand or talking to you. With OM1, you can talk to OpenAI's **gpt-4o** and literally shake hands with it.
 
 ## Key Features:
 

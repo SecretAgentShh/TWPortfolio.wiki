@@ -23,4 +23,4 @@ Note: Using the placeholder key **openmind-free** is rate-limited.
  the input and output in the terminal. \
  For easy debugging, add `--debug` to see additional logging information.
 
-Congratulations, you just got started with OM1 and can now explore its capabilities!
+Congratulations!, you just got started with OM1 and can now explore its capabilities.

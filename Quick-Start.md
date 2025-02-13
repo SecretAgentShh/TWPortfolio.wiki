@@ -1,6 +1,6 @@
 # Hello World program
 
-Let's create an AI agent named '_Spot_' in an example program called '_Hello World_' to help you get a quick look and feel of working with OM1. The program enables the '_Spot_' agent to access your webcam to capture and label objects. These label captions are then sent to `OpenAI 4o` LLM which returns commands like `movement`, `speech` and `face`. These commands are displayed on WebSim along with basic timing and other debugging information.
+To get a look and feel of working with OM1, with an example program called '_Hello World_' let's create an AI agent named '_Spot_'. The program enables the '_Spot_' agent to access your webcam to capture and label objects. These label captions are then sent to `OpenAI 4o` LLM which returns commands like `movement`, `speech` and `face`. These commands are displayed on WebSim along with basic timing and other debugging information.
 
 1. Clone the repo [here](https://github.com/OpenmindAGI/OM1.git) on your Github account.
 

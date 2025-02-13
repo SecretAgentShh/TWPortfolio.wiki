@@ -1,0 +1,1 @@
+Please ensure to check out Openmind's official documentation. This is merely a sample and is in no means comprehensive documentation or serve as a substitute.

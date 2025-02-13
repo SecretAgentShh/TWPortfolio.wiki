@@ -11,8 +11,9 @@ _Note:_ You will need to have the Rust Python package manager `uv` installed to 
 * On Linux, type the shell command `curl -LsSf https://astral.sh/uv/install.sh | sh`.
 
 2. Configure your variables. \
-Locate the `config` folder and add your Openmind API key in `/config/spot.json`. If you do not already have one, you can obtain a free access key at https://portal.openmind.org/. 
-Note: Using the placeholder key **openmind-free** is rate-limited.
+Locate the `config` folder and add your Openmind API key in `/config/spot.json`. If you do not already have one, you can obtain a free access key at https://portal.openmind.org/.  
+
+_Note:_ Using the placeholder key **openmind-free** is rate-limited.
 
 ![image](https://github.com/user-attachments/assets/94eecf5c-3870-4737-871f-3c2d76ffc80a)
 

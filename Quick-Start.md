@@ -21,7 +21,7 @@ _Note:_ Using the placeholder key **openmind-free** is rate-limited.
 
 ![image](https://github.com/user-attachments/assets/d5d544b6-93d2-40e7-a9d6-69eeeb004505)
 
- Go to [http://localhost:8000](http://localhost:8000) to see real time logs along with 
+4. Go to [http://localhost:8000](http://localhost:8000) to see real time logs along with 
  the input and output in the terminal. \
  For easy debugging, add `--debug` to see additional logging information.
 

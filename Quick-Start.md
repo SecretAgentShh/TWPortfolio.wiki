@@ -16,7 +16,7 @@ Note: Using the placeholder key **openmind-free** is rate-limited.
 
 ![image](https://github.com/user-attachments/assets/94eecf5c-3870-4737-871f-3c2d76ffc80a)
 
-3. Run the program with the name Spot, a Hello World agent.
+3. Run the program with the name Spot, a Hello World agent. Please wait for a short while before real time information is displayed.
 
 ![image](https://github.com/user-attachments/assets/d5d544b6-93d2-40e7-a9d6-69eeeb004505)
 

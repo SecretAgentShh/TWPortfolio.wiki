@@ -15,6 +15,9 @@ Note: Using the placeholder key **openmind-free** is rate-limited.
 ![image](https://github.com/user-attachments/assets/94eecf5c-3870-4737-871f-3c2d76ffc80a)
 
 3. Run the program with the name Spot, a Hello World agent.
+
 ![image](https://github.com/user-attachments/assets/d5d544b6-93d2-40e7-a9d6-69eeeb004505)
 
-Go to [http://localhost:8000](http://localhost:8000) to see real time logs along with the input and output in the terminal. For easy debugging, add `--debug` to see additional logging information.
+ Go to [http://localhost:8000](http://localhost:8000) to see real time logs along with 
+ the input and output in the terminal. \
+ For easy debugging, add `--debug` to see additional logging information.

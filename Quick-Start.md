@@ -1,0 +1,21 @@
+# Hello World
+
+Let's create an AI agent named '_Spot_' in an example program called '_Hello World_' to help you get a quick start: 
+1. Clone the repo [here](https://github.com/OpenmindAGI/OM1.git) on your Github account.
+
+![image](https://github.com/user-attachments/assets/0615ec0b-553a-4d66-95c0-a910935a095e)
+_Note:_ You will need to have the Rust Python package manager `uv` installed to run the program.
+* To install on MAC OS X, type the command in Homebrew `brew install uv`.
+* On Linux, type the shell command `curl -LsSf https://astral.sh/uv/install.sh | sh`.
+
+2. Configure your variables. \
+Add your Openmind API key in `/config/spot.json`. You can obtain a free access key at https://portal.openmind.org/. 
+Note: Using the placeholder key **openmind-free** is rate-limited.
+
+![image](https://github.com/user-attachments/assets/94eecf5c-3870-4737-871f-3c2d76ffc80a)
+
+3. Run the program with the name Spot, a Hello World agent.
+![image](https://github.com/user-attachments/assets/d5d544b6-93d2-40e7-a9d6-69eeeb004505)
+
+Go to [http://localhost:8000](http://localhost:8000) to see real time logs in the terminal along with input and output in the webpage for easy debugging.
+

@@ -5,6 +5,7 @@ In this example program, _Hello World_, let's create an AI agent named Spot. Thi
 1. Clone the repo [here](https://github.com/OpenmindAGI/OM1.git) on Github.
 
 ![image](https://github.com/user-attachments/assets/0615ec0b-553a-4d66-95c0-a910935a095e)
+
 _Note:_ You will need to have the Rust Python package manager `uv` installed to run the program.
 * To install on MAC OS X, type the command in Homebrew `brew install uv`.
 * On Linux, type the shell command `curl -LsSf https://astral.sh/uv/install.sh | sh`.

@@ -1,4 +1,4 @@
-# Hello World
+# Hello World program
 
 Let's create an AI agent named '_Spot_' in an example program called '_Hello World_' to help you get a quick start: 
 1. Clone the repo [here](https://github.com/OpenmindAGI/OM1.git) on your Github account.
